@@ -1,5 +1,9 @@
 # LazyDFU FAQ
 
+## Is LazyDFU compatible with clients and servers?
+
+Yes, and it will have similar impacts for both - reduced CPU consumption on startup and faster startup times.
+
 ## Is LazyDFU compatible with my mod(pack)?
 
 Most likely, yes. LazyDFU is a very minimally invasive mod.
