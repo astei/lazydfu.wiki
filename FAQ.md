@@ -8,6 +8,13 @@ Yes, and it will have similar impacts for both - reduced CPU consumption on star
 
 Most likely, yes. LazyDFU is a very minimally invasive mod.
 
+## Why isn't LazyDFU updated?
+
+Because LazyDFU is such a very minimally invasive mod. Due to the use of intermediary mappings and the structure of how DFU is setup in Minecraft, _this mod rarely, if ever_ requires updates. Any updates will involve:
+
+* code changes if DFU setup is changed in a future version of Minecraft
+* toolchain updates if required
+
 ## Why does my allocated memory usage go down after I add LazyDFU?
 
 DataFixerUpper initialization is not just CPU-intensive, but also memory-intensive as well. Since LazyDFU skips precaching data fixer rules at startup, the actual memory usage of the game can appear to come down. This is both good and bad. It's bad since allocating less memory can lead to lag spikes from garbage collection, but it's good since the game really is using less memory.
